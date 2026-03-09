@@ -8,8 +8,8 @@ export default function LoginTokenContextProvider({children}) {
     let logedUserId = null;
 
     
-    if(localStorage.getItem("LoginUserToken"));
-      logedUserId = jwtDecode(localStorage.getItem("LoginUserToken"));
+    if(localStorage.getItem("LoginUserToken")) logedUserId = jwtDecode(localStorage.getItem("LoginUserToken"));
+     
     
   return (
     <LoginTokenContext.Provider value={{loginToken, SetLoginToken, logedUserId}}>
